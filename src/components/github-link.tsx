@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 export default function GithubLink() {
   return (
     <a
-      href="https://github.com/CodingWithAbii/LocalPass"
+      href="https://github.com/CodingWithAbii/PalettePrime"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-4 left-4 z-50"

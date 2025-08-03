@@ -2,8 +2,6 @@
 
 Palette Prime is a modern, feature-rich color palette generator designed for designers and developers. Create, customize, and export beautiful color schemes with ease. This tool is built with Next.js, Tailwind CSS, and leverages AI for intelligent palette suggestions.
 
-![Palette Prime Screenshot](https://placehold.co/800x450.png?text=App+Screenshot)
-*Replace this with a screenshot of your application.*
 
 ## ✨ Features
 
@@ -37,8 +35,8 @@ You need to have Node.js and npm installed on your machine.
 
 1.  **Clone the repository**
     ```sh
-    git clone https://github.com/your-username/palette-prime.git
-    cd palette-prime
+    git clone https://github.com/CodingWithAbii/PalettePrime.git
+    cd PalettePrime
     ```
 2.  **Install NPM packages**
     ```sh
